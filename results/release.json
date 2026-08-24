@@ -1,0 +1,54 @@
+{
+  "split": "locked temporal test",
+  "selected_model": "item_knn",
+  "threshold_or_ranking_policy_selected_on": "validation split only",
+  "selection": {
+    "split": "validation only",
+    "selection_metric": "ndcg_at_10",
+    "selected_model": "item_knn",
+    "candidates": {
+      "popularity": {
+        "recall_at_10": 0.042218543046357616,
+        "ndcg_at_10": 0.020691351209474868,
+        "mrr_at_10": 0.014291035950804162,
+        "catalog_coverage": 0.04609837754313675,
+        "mean_novelty": 8.132092520758917,
+        "users_evaluated": 6040
+      },
+      "item_knn": {
+        "recall_at_10": 0.05645695364238411,
+        "ndcg_at_10": 0.028127179768086562,
+        "mrr_at_10": 0.019606788079470198,
+        "catalog_coverage": 0.09605974761782127,
+        "mean_novelty": 8.44876124033829,
+        "users_evaluated": 6040
+      },
+      "hybrid": {
+        "recall_at_10": 0.05513245033112583,
+        "ndcg_at_10": 0.027366309487267024,
+        "mrr_at_10": 0.019065423630820984,
+        "catalog_coverage": 0.13984032964202936,
+        "mean_novelty": 8.78738638822983,
+        "users_evaluated": 6040
+      }
+    },
+    "train_rows": 988129,
+    "validation_rows": 6040
+  },
+  "test_metrics": {
+    "recall_at_10": 0.04701986754966887,
+    "ndcg_at_10": 0.024335370476046315,
+    "mrr_at_10": 0.01747812204351939,
+    "catalog_coverage": 0.09477208344063869,
+    "mean_novelty": 8.449606034630548,
+    "users_evaluated": 6040
+  },
+  "train_rows_after_refit": 994169,
+  "test_rows": 6040,
+  "dataset": "MovieLens 1M",
+  "metadata": {
+    "python": "3.13.2",
+    "ranking_cutoff": 10
+  },
+  "interpretation": "Offline ranking metrics estimate relevance for held-out historical interactions; they do not measure user satisfaction or production impact."
+}
